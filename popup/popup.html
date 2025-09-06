@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="header">
+      <h2>Smart Highlighter</h2>
+      <div class="stats">
+        <span id="highlight-count">0 highlights</span>
+      </div>
+    </div>
+    
+    <div class="color-section">
+      <h3>Highlight Color</h3>
+      <div class="color-options">
+        <button class="color-option active" data-color="#ffeb3b" style="background-color: #ffeb3b;"></button>
+        <button class="color-option" data-color="#4caf50" style="background-color: #4caf50;"></button>
+        <button class="color-option" data-color="#2196f3" style="background-color: #2196f3;"></button>
+        <button class="color-option" data-color="#e91e63" style="background-color: #e91e63;"></button>
+        <button class="color-option" data-color="#ff9800" style="background-color: #ff9800;"></button>
+      </div>
+    </div>
+    
+    <div class="highlights-section">
+      <h3>Page Highlights</h3>
+      <div id="highlights-list" class="highlights-list">
+        <!-- Highlights will be populated here -->
+      </div>
+    </div>
+    
+    <div class="actions">
+      <button id="export-btn" class="action-btn">Export All</button>
+      <button id="clear-btn" class="action-btn danger">Clear Page</button>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
